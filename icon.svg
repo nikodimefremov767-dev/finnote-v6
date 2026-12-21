@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Кошелёк и три биржевые свечи роста</title>
+  <rect width="512" height="512" fill="#121214"/>
+
+  <g fill="#FFDD2D">
+    <rect x="137" y="148" width="12" height="134"/>
+    <rect x="121" y="173" width="44" height="57"/>
+    <rect x="230" y="103" width="12" height="150"/>
+    <rect x="214" y="128" width="44" height="58"/>
+    <rect x="323" y="58" width="12" height="177"/>
+    <rect x="307" y="83" width="44" height="66"/>
+  </g>
+
+  <defs>
+    <path id="wallet" d="M119 249 328 214Q361 209 371 244L376 257H382C399 257 410 269 410 286V384C410 402 398 414 380 414H117C99 414 86 401 86 383V285C86 266 98 253 119 249Z"/>
+    <path id="strap" d="M334 306H422Q436 306 436 320V351Q436 365 422 365H334C318 365 305 352 305 335.5S318 306 334 306Z"/>
+  </defs>
+
+  <g fill="#121214" stroke="#121214" stroke-linejoin="round">
+    <use href="#wallet" stroke-width="38"/>
+    <use href="#strap" stroke-width="24"/>
+  </g>
+  <use href="#wallet" fill="#222226" stroke="#FFDD2D" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M98 259Q107 269 124 269H345Q365 269 376 257" fill="none" stroke="#FFDD2D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#strap" fill="#FFDD2D"/>
+  <circle cx="336" cy="335.5" r="11" fill="#222226"/>
+</svg>
